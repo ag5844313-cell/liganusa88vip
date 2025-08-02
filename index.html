@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Redirecting...</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: radial-gradient(circle at center, #111 0%, #000 100%);
+      font-family: 'Segoe UI', sans-serif;
+      color: #FFD700;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      overflow: hidden;
+      text-align: center;
+    }
+
+    .stars {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      background: transparent;
+      z-index: 0;
+    }
+
+    .star {
+      position: absolute;
+      width: 2px;
+      height: 2px;
+      background: #fff;
+      border-radius: 50%;
+      animation: twinkle 2s infinite ease-in-out alternate;
+    }
+
+    @keyframes twinkle {
+      0% { opacity: 0.2; }
+      100% { opacity: 1; }
+    }
+
+    .logo {
+      margin-bottom: 20px;
+      z-index: 1;
+    }
+
+    .logo img {
+      width: 120px;
+      height: auto;
+      filter: drop-shadow(0 0 10px #FFD700);
+    }
+
+    h1 {
+      font-size: 2.3rem;
+      margin: 0;
+      text-shadow: 0 0 10px #FFD700, 0 0 25px #FFB300;
+      animation: glow 1.5s infinite alternate;
+      z-index: 1;
+    }
+
+    p {
+      font-size: 1rem;
+      color: #f9e87f;
+      margin-top: 10px;
+      z-index: 1;
+    }
+
+    .bar {
+      margin-top: 30px;
+      width: 200px;
+      height: 8px;
+      background: #333;
+      border-radius: 5px;
+      overflow: hidden;
+      z-index: 1;
+    }
+
+    .bar span {
+      display: block;
+      height: 100%;
+      width: 0;
+      background: linear-gradient(90deg, #FFD700, #FFA500);
+      animation: load 1.8s linear forwards;
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 5px #FFD700; }
+      to { text-shadow: 0 0 25px #FFB300; }
+    }
+
+    @keyframes load {
+      100% { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="stars">
+    <!-- Bintang acak -->
+    <script>
+      for (let i = 0; i < 100; i++) {
+        const star = document.createElement('div');
+        star.classList.add('star');
+        star.style.top = ${Math.random() * 100}%;
+        star.style.left = ${Math.random() * 100}%;
+        star.style.animationDuration = ${Math.random() * 3 + 2}s;
+        document.querySelector('.stars').appendChild(star);
+      }
+    </script>
+  </div>
+
+  <div class="logo">
+    <img src="https://jawara88-image.pages.dev/JAWARA88-03.gif" alt="Logo Jawara88" />
+  </div>
+
+  <h1>Di Tunggu Sebentar ya Bosku</h1>
+  <p>Anda Akan Segera Terhubung Ke Situs Jawara88 Terpercaya...</p>
+  <div class="bar"><span></span></div>
+
+  <script>
+    const urls = [
+      "https://www.jawara88qwerty.xyz/register?ref=ZABABAW0WDV",
+      "https://www.jawara88qwerty.store/register?ref=ZABABAW0WDV",
+      "https://www.jawara88qwert.site/register?ref=ZABABAW0WDV",
+      "https://www.jawara88qwer.space/register?ref=ZABABAW0WDV",
+      "https://www.jawara88qwer.site/register?ref=ZABABAW0WDV",
+      "https://www.photistics.com/register?ref=ZABABAW0WDV"
+    ];
+    const randomURL = urls[Math.floor(Math.random() * urls.length)];
+    setTimeout(() => {
+      window.location.href = randomURL;
+    }, 1800);
+  </script>
+</body>
+</html>
